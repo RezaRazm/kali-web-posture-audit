@@ -51,6 +51,7 @@ Security Headers:
 
 - **Permanent Figshare Software DOI:** [10.6084/m9.figshare.35510950.v1](https://doi.org/10.6084/m9.figshare.35510950.v1) ([Figshare Archive Record](https://figshare.com/articles/software/kali-web-posture-audit_v1_0_0_Zero-Dependency_Passive_HTTP_Security_Headers_TLS_Posture_Auditor/35510950))
 - **Researcher Profile:** [Reza Razm on Figshare](https://figshare.com/authors/Reza_Razm/26972515)
+- **Interactive Security-Headers Benchmark:** [HTTP Security Headers & TLS 1.3 Posture Benchmark 2026 on Tableau Public](https://public.tableau.com/app/profile/reza.razm/viz/HTTPSecurityHeadersTLS1_3PostureBenchmark2026/Sheet1)
 - **Python Open-Source Directory:** [kali-web-posture-audit on LibHunt](https://www.libhunt.com/r/kali-web-posture-audit)
 
 ## Licence
