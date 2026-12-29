@@ -5,11 +5,22 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-29"
 license: MIT
+doi: "10.6084/m9.figshare.35510950.v1"
+identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.35510950.v1"
+    description: "Permanent Figshare software archive DOI for kali-web-posture-audit v1.0.0"
+  - type: url
+    value: "https://figshare.com/authors/Reza_Razm/26972515"
+    description: "Reza Razm Figshare Researcher Profile"
+  - type: url
+    value: "https://www.libhunt.com/r/kali-web-posture-audit"
+    description: "LibHunt Python open-source project listing"
 abstract: "Zero-dependency Python 3 and Bash command-line utilities for auditing HTTP transport and browser security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) alongside search and AI-crawler robots.txt directives."
 authors:
   - family-names: "Razm"
     given-names: "Reza"
-    affiliation: "Hand On Web Ltd, Chester, United Kingdom"
+    affiliation: "Independent Cybersecurity Researcher, Chester, United Kingdom"
     website: "https://rezarazm.com/"
 repository-code: "https://github.com/RezaRazm/kali-web-posture-audit"
 url: "https://rezarazm.com/"
