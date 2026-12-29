@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://www.libhunt.com/r/kali-web-posture-audit"
     description: "LibHunt Python open-source project listing"
+  - type: url
+    value: "https://public.tableau.com/app/profile/reza.razm/viz/HTTPSecurityHeadersTLS1_3PostureBenchmark2026/Sheet1"
+    description: "Interactive Tableau Public HTTP Security Headers & TLS 1.3 Posture Benchmark (2026)"
 abstract: "Zero-dependency Python 3 and Bash command-line utilities for auditing HTTP transport and browser security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) alongside search and AI-crawler robots.txt directives."
 authors:
   - family-names: "Razm"
