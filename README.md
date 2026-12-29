@@ -47,6 +47,12 @@ Security Headers:
 - **Security & Engineering Craft:** Kali Linux, reverse engineering (Ghidra, IDA Pro), scripting and automation (Python, Bash, PowerShell), firewalls and IDS (Cybersecurity Internship at Chester Zoo), cloud security (Azure, AWS, Azure Defender), and production multi-agent AI & Voice AI systems.
 - **Website & CV Requests:** [https://rezarazm.com/](https://rezarazm.com/) (`reza@rezarazm.com`)
 
+## Archival DOI & Public Mirrors
+
+- **Permanent Figshare Software DOI:** [10.6084/m9.figshare.35510950.v1](https://doi.org/10.6084/m9.figshare.35510950.v1) ([Figshare Archive Record](https://figshare.com/articles/software/kali-web-posture-audit_v1_0_0_Zero-Dependency_Passive_HTTP_Security_Headers_TLS_Posture_Auditor/35510950))
+- **Researcher Profile:** [Reza Razm on Figshare](https://figshare.com/authors/Reza_Razm/26972515)
+- **Python Open-Source Directory:** [kali-web-posture-audit on LibHunt](https://www.libhunt.com/r/kali-web-posture-audit)
+
 ## Licence
 
 MIT License. See [LICENSE](LICENSE).
