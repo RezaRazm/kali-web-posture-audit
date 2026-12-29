@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kali-web-posture-audit"
+version = "1.0.0"
+description = "Zero-dependency Python & Bash CLI for auditing HTTP security headers, HTTPS posture, and search/AI-crawler robots.txt directives."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Reza Razm", email = "reza@rezarazm.com" }
+]
+keywords = ["cybersecurity", "kali-linux", "security-headers", "hsts", "robots-txt", "ai-security", "appsec"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: Internet :: WWW/HTTP"
+]
+
+[project.urls]
+Homepage = "https://rezarazm.com/"
+Repository = "https://github.com/RezaRazm/kali-web-posture-audit"
+Issues = "https://github.com/RezaRazm/kali-web-posture-audit/issues"
+
+[project.scripts]
+kali-web-posture-audit = "audit_posture:main"
+
+[tool.setuptools]
+py-modules = ["audit_posture"]
