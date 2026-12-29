@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "kali-web-posture-audit"
+message: "If you use this software in security assessments, teaching, or research, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+abstract: "Zero-dependency Python 3 and Bash command-line utilities for auditing HTTP transport and browser security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) alongside search and AI-crawler robots.txt directives."
+authors:
+  - family-names: "Razm"
+    given-names: "Reza"
+    affiliation: "Hand On Web Ltd, Chester, United Kingdom"
+    website: "https://rezarazm.com/"
+repository-code: "https://github.com/RezaRazm/kali-web-posture-audit"
+url: "https://rezarazm.com/"
+keywords:
+  - cybersecurity
+  - kali-linux
+  - security-headers
+  - hsts
+  - appsec
+  - robots-txt
+  - ai-crawlers
+  - python
+  - bash
